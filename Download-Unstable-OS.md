@@ -11,3 +11,6 @@ From the nix terminal run:
 
 4. Run the update-core-temp
 `./updater-core-temp.sh`
+
+This is a temporary tool to allow immediate updating across different systems testing code changes and environmental factors.
+
