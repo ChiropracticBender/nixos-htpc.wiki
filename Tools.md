@@ -13,6 +13,14 @@ From the nix terminal run:
 4. Run the update-core-temp
 `./install.sh`
 
+# Upgrade-Repo.sh
+
 This tool will wipe the HTPC directory, download the latest changes from GitHub and install them to your system. This is intended for testing purposes only. 
+
+The upgrade repo script copies all content from the developers `/etc/nixos` configs and pushes them to;
+
+`dev-htpc` - local development environment connected to GitHub.
+
+`htpc` client environment.
 
 
