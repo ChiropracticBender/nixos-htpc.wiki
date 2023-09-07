@@ -10,7 +10,7 @@ From the nix terminal run:
 `cd nixos-htpc/tools`
 
 4. Run the update-core-temp
-`./updater-core-temp.sh`
+`./installer.sh`
 
-This is a temporary tool to allow immediate updating across different systems testing code changes and environmental factors.
+This tool will wipe the HTPC directory, download the latest changes from GitHub and install them to your system. This is intended for testing purposes only. 
 
