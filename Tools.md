@@ -13,6 +13,13 @@ From the nix terminal run:
 4. Run the update-core-temp
 `./install.sh`
 
+5. After First Installation
+The install script can be located at;
+```
+cd /htpc-tools
+```
+Use this to update to the bleeding edge repo updates. An update client will be made in the future.
+
 # Upgrade-Repo.sh
 
 This tool will wipe the HTPC directory, download the latest changes from GitHub and install them to your system. This is intended for testing purposes only. 
