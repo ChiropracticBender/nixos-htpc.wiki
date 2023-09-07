@@ -19,10 +19,12 @@ The install script can be located at;
 cd /htpc-tools
 ```
 You can run the script by typing;
+
 ```
 cd /htpc-tools && ./install.sh
-Use this to update to the bleeding edge repo updates. An update client will be made in the future.
 ```
+
+Use this to update to the bleeding edge repo updates. An update client will be made in the future.
 
 # Upgrade-Repo.sh
 
