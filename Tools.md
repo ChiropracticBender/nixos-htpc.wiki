@@ -2,16 +2,28 @@
 From the nix terminal run:
 
 1. Enter the Nix Shell Git
-`nix-shell -p git`
+```
+nix-shell -p git
+```
 
 2. Clone this repo
-`git clone https://github.com/ChiropracticBender/nixos-htpc`
+```
+git clone https://github.com/ChiropracticBender/nixos-htpc
+```
 
 3. Move into the tools directory
-`cd nixos-htpc/tools`
+```
+cd nixos-htpc/tools
+```
+4. Make install.sh executable.
+```
+sudo chmod +x install.sh
+```
 
 4. Run the update-core-temp
-`./install.sh`
+```
+./install.sh
+```
 
 5. After First Installation
 The install script can be located at;
